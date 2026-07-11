@@ -13,20 +13,20 @@ return {
       inlay_hints = { enabled = false }
     },
   },
-  {
-    "saghen/blink.cmp",
-    opts = {
-      completion = {
-        -- ghost_text = { enabled = false },
-        list = {
-          selection = {
-            preselect = false,
-            auto_insert = false
-          }
-        }
-      }
-    }
-  },
+  -- {
+  --   "saghen/blink.cmp",
+  --   opts = {
+  --     completion = {
+  --       -- ghost_text = { enabled = false },
+  --       list = {
+  --         selection = {
+  --           preselect = false,
+  --           auto_insert = false
+  --         }
+  --       }
+  --     }
+  --   }
+  -- },
   {
     "stevearc/conform.nvim",
     opts = {
